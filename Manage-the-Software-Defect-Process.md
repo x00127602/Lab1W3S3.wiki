@@ -19,3 +19,5 @@ A way to limit the amount of bugs in your software is the Defect Management Proc
 1. **Process Improvement :** Improvements made to cod to remove bug. Program leadership advice the teams that efforts should be made to analyze the process and find out the cause behind the defects and also analyze the fact to prevent such defects.
   
 References: https://intensetesting.wordpress.com/2014/06/06/defect-management-process/
+
+![](http://gifimage.net/wp-content/uploads/2017/08/thats-all-folks-gif-4.gif)
