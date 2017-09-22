@@ -20,5 +20,5 @@ A way to limit the amount of bugs in your software is the Defect Management Proc
   
 References: https://intensetesting.wordpress.com/2014/06/06/defect-management-process/
 
-# Images
-.center![center-aligned image](http://gifimage.net/wp-content/uploads/2017/08/thats-all-folks-gif-4.gif)
+
+![center-aligned image](http://gifimage.net/wp-content/uploads/2017/08/thats-all-folks-gif-4.gif)
