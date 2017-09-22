@@ -2,7 +2,7 @@
 
 
 ***
- Can appear in your software this is know as a defect (or bug) it can be the difference between expected results and the actual result. To avoid or to rid yourself of bugs testing is the most effective way. Defects should be found as early as possible to minimize the cost. The longer the bug remains the more the cost increases.
+ > Can appear in your software this is know as a defect (or bug) it can be the difference between expected results and the actual result. To avoid or to rid yourself of bugs testing is the most effective way. Defects should be found as early as possible to minimize the cost. The longer the bug remains the more the cost increases.
 
 A way to limit the amount of bugs in your software is the Defect Management Process structure which can be seen below 
 
